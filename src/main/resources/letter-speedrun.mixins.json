@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "package": "me.jacqueb.letterspeedrun.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [],
+  "client": [
+      "GameRendererAccessor",
+      "ScreenEffectRendererAccessor",
+      "ScreenEffectRendererMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

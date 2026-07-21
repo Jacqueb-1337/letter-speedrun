@@ -1,0 +1,18 @@
+# Local build products and toolchains
+.gradle/
+build/
+tools/
+
+# Local reference/extraction inputs; they are not required to build the mod.
+vendor/
+.totem-stage-*/
+worldly-speedrun-items*.txt
+extract-worldly-items.ps1
+
+# IDE and operating-system files
+.idea/
+*.iml
+.vscode/
+*.log
+Thumbs.db
+.DS_Store

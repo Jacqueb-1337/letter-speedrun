@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "letterspeedrun",
+  "version": "${version}",
+  "name": "Letter Speedrun",
+  "description": "A server-authoritative letter item race with a NASCAR-style start.",
+  "authors": ["Jacqueb"],
+  "icon": "assets/letterspeedrun/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["me.jacqueb.letterspeedrun.LetterSpeedrunMod"],
+    "client": ["me.jacqueb.letterspeedrun.client.LetterSpeedrunClient"]
+  },
+  "mixins": ["letter-speedrun.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": ">=26.1 <=26.1.2",
+    "java": ">=25"
+  }
+}
